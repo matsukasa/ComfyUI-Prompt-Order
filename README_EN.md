@@ -2,6 +2,14 @@
 
 # ComfyUI-Prompt-Order
 
+[![Tests](https://github.com/matsukasa/ComfyUI-Prompt-Order/actions/workflows/test.yml/badge.svg)](https://github.com/matsukasa/ComfyUI-Prompt-Order/actions/workflows/test.yml)
+[![Publish to Comfy Registry](https://github.com/matsukasa/ComfyUI-Prompt-Order/actions/workflows/publish.yml/badge.svg)](https://github.com/matsukasa/ComfyUI-Prompt-Order/actions/workflows/publish.yml)
+[![Version](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatsukasa%2FComfyUI-Prompt-Order%2Fmain%2Fpyproject.toml&query=%24.project.version&label=version)](https://registry.comfy.org/nodes/prompt-order)
+[![ComfyUI Registry](https://img.shields.io/badge/ComfyUI-Registry-6a5acd)](https://registry.comfy.org/nodes/prompt-order)
+[![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue)](pyproject.toml)
+[![Stars](https://img.shields.io/github/stars/matsukasa/ComfyUI-Prompt-Order)](https://github.com/matsukasa/ComfyUI-Prompt-Order/stargazers)
+[![Bluesky Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpublic.api.bsky.app%2Fxrpc%2Fapp.bsky.actor.getProfile%3Factor%3Dmatsukasa0608.bsky.social&query=%24.followersCount&label=Bluesky%20Followers&logo=bluesky)](https://bsky.app/profile/matsukasa0608.bsky.social)
+
 A standalone ComfyUI custom node that classifies the tags in an existing prompt and rearranges them in your chosen order. You can pin tags to the beginning or end and add or override classifications with a user dictionary. It processes strings on the CPU using the Python standard library.
 
 ## Installation
