@@ -6,9 +6,11 @@
 [![Publish to Comfy Registry](https://github.com/matsukasa/ComfyUI-Prompt-Order/actions/workflows/publish.yml/badge.svg)](https://github.com/matsukasa/ComfyUI-Prompt-Order/actions/workflows/publish.yml)
 [![Version](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmatsukasa%2FComfyUI-Prompt-Order%2Fmain%2Fpyproject.toml&query=%24.project.version&label=version)](https://registry.comfy.org/nodes/prompt-order)
 [![ComfyUI Registry](https://img.shields.io/badge/ComfyUI-Registry-6a5acd)](https://registry.comfy.org/nodes/prompt-order)
+[![Registry Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.comfy.org%2Fnodes%2Fprompt-order&query=%24.downloads&label=Registry%20Downloads)](https://registry.comfy.org/nodes/prompt-order)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue)](pyproject.toml)
 [![Stars](https://img.shields.io/github/stars/matsukasa/ComfyUI-Prompt-Order)](https://github.com/matsukasa/ComfyUI-Prompt-Order/stargazers)
 [![Bluesky Followers](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpublic.api.bsky.app%2Fxrpc%2Fapp.bsky.actor.getProfile%3Factor%3Dmatsukasa0608.bsky.social&query=%24.followersCount&label=Bluesky%20Followers&logo=bluesky)](https://bsky.app/profile/matsukasa0608.bsky.social)
+[![Last Commit](https://img.shields.io/github/last-commit/matsukasa/ComfyUI-Prompt-Order)](https://github.com/matsukasa/ComfyUI-Prompt-Order/commits)
 
 既存のプロンプトをタグごとに分類し、選択した順番へ並べ替える独立したComfyUIカスタムノードです。先頭・末尾への固定と、ユーザー辞書による分類の追加・上書きに対応します。CPUで文字列だけを処理し、Python標準ライブラリを使用します。
 
